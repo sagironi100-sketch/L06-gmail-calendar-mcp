@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "ask": [
+      "mcp__gmail-calendar__create_draft",
+      "mcp__gmail-calendar__create_event"
+    ]
+  }
+}

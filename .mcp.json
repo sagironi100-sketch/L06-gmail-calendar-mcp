@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "gmail-calendar": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "--directory", "${CLAUDE_PROJECT_DIR:-.}", "server.py"],
+      "env": {
+        "GOOGLE_PRIVATE_DIR": "${GOOGLE_PRIVATE_DIR}"
+      }
+    }
+  }
+}

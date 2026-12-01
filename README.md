@@ -127,6 +127,11 @@ The server waits silently for an MCP client. Ctrl+C stops it.
 | `Google rejected the saved token` | It expired or was revoked; repeat step 3. Tokens of apps in Testing status expire after 7 days |
 
 ## Test results (November 25, 2026)
+Gmail draft
+<img width="471" height="1024" alt="image" src="https://github.com/user-attachments/assets/a00af005-cfd8-439d-9b16-e72399be6003" />
+
+Google Calendar event
+<img width="471" height="1024" alt="image" src="https://github.com/user-attachments/assets/ae5ffa42-e387-413b-b49c-4fe6612f66b4" />
 
 Each tool was called through Claude Code on a real Google account. All calls
 returned without errors.
